@@ -60,7 +60,7 @@ It runs as a fully compliant MCP server, deployable via PyPI or Docker, and scal
 | **[Getting Help](https://github.com/IBM/mcp-context-forge/issues/2504)** | Support options, FAQ, community channels |
 | **[Issue Guide](https://github.com/IBM/mcp-context-forge/issues/2502)** | How to file bugs, request features, contribute |
 | **[Full Documentation](https://ibm.github.io/mcp-context-forge/)** | Complete guides, tutorials, API reference |
-| **[Deprecations](https://ibm.github.io/mcp-context-forge/deprecations/)** | Deprecated runtime paths and migration guidance |
+| **[Deprecations](https://ibm.github.io/mcp-context-forge/latest/deprecations/)** | Deprecated runtime paths and migration guidance |
 
 ---
 
@@ -635,11 +635,6 @@ For detailed setup, workflows, and GitHub Codespaces instructions, see **[Develo
 make venv install-dev      # create .venv + install deps + build Admin UI
 make serve                 # gunicorn on :4444
 ```
-
-Rust workspace note:
-- Workspace-owned Rust crates live under `crates/` and are picked up by the root `Cargo.toml` via `crates/*`.
-- Run `cargo build`, `cargo test`, and `cargo check` from the repo root to cover the shared workspace.
-- `make venv install-dev` creates the root `.venv`, which is also reused by the workspace's PyO3/maturin builds.
 
 <details>
 <summary><strong>Alternative: UV or pip</strong></summary>
